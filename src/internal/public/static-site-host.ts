@@ -15,6 +15,8 @@ export const staticSiteHost = defineProvider({
   resourceTypes: {
     site: defineResourceType({
       module: "sites",
+      label: "Sites",
+      description: "Static sites the host serves from a repository's built files",
       spec: v.object({
         repository: v.object({ owner: v.string(), name: v.string() }),
         /** The site's own domain, e.g. "docs.example.org"; absent for the host's own address. */
